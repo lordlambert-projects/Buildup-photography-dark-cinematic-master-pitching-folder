@@ -1,0 +1,21 @@
+.intro{border:0;width:100%;height:100dvh;max-width:none;max-height:none;margin:0;overflow:hidden;background:#090909;padding:0}
+.intro[open]{display:grid;place-items:center}
+.intro__border{position:absolute;inset:clamp(.9rem,4vw,4rem);border:1px solid #5c4a37}
+.intro__wordmark{position:absolute;z-index:1}
+.intro__wordmark img{width:clamp(105px,17vw,200px);height:auto}
+.intro__frames{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.intro__frame{position:absolute;width:clamp(140px,35vw,570px);aspect-ratio:1.5;overflow:hidden;border:1px solid #bc9873;background:#15110d}
+.intro__frame picture,.intro__frame img{width:100%;height:100%;object-fit:cover}
+.intro__frame--1{z-index:2}
+.intro__frame--0,.intro__frame--2{z-index:1}
+.intro [data-intro-skip]{position:absolute;z-index:4;bottom:clamp(2rem,6vh,6rem);right:clamp(1.8rem,6vw,6rem);background:#090909}
+.film-deck{display:none;position:fixed;inset:0;overflow:hidden;z-index:40;background:#090909;pointer-events:none;perspective:1100px}
+.film-deck.is-active{display:grid;place-items:center}
+.film-deck__card{position:absolute;width:min(77vw,1020px);height:min(68dvh,685px);max-height:90%;border:1px solid #8b6b46;background:#1b1814;box-shadow:0 18px 50px #0009;overflow:hidden;transform-style:preserve-3d;will-change:transform;transform-origin:50% 62%}
+.film-deck__card:nth-child(2){background:#292019}
+.film-deck__card:last-child{background:#0f0d0b}
+.film-deck__card>div{width:100%;height:100%;background-size:cover;background-position:center}
+body.is-deck-active .route-shell{will-change:transform}
+.focus-cursor{position:fixed;top:0;left:0;z-index:20;pointer-events:none;width:30px;height:30px;border:1px solid var(--accent-hover);clip-path:polygon(0 0,30% 0,30% 5%,70% 5%,70% 0,100% 0,100% 30%,95% 30%,95% 70%,100% 70%,100% 100%,70% 100%,70% 95%,30% 95%,30% 100%,0 100%,0 70%,5% 70%,5% 30%,0 30%);opacity:0}
+.focus-cursor.is-active{opacity:1}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.film-deck{display:none!important}}

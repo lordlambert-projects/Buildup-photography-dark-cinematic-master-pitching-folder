@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.site/
+*.zip
+*.tar.gz
+.env
+.env.*
+.DS_Store
+Thumbs.db
+release/
+.vercel/

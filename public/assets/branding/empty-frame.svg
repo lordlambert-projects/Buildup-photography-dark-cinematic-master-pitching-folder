@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <path fill="#181818" d="M0 0h1200v800H0z"/>
+  <path fill="none" stroke="#8b785e" stroke-width="2" d="M90 85H55v35m1055-35h35v35M55 680v35h35m1020 0h35v-35M585 400h30m-15-15v30"/>
+  <text x="600" y="465" text-anchor="middle" fill="#a5a29c" font-family="sans-serif" font-size="21" letter-spacing="4">MEDIA FRAME</text>
+</svg>
